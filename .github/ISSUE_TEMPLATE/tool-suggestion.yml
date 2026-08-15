@@ -1,0 +1,83 @@
+name: Suggest an automation tool
+description: Propose a tool for inclusion in the curated directory.
+title: "[Tool suggestion]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a tool. Please provide factual information and disclose any affiliation.
+  - type: input
+    id: tool-name
+    attributes:
+      label: Tool name
+      placeholder: Example Automation Tool
+    validations:
+      required: true
+  - type: input
+    id: official-url
+    attributes:
+      label: Official URL
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested category
+      options:
+        - Workflow Automation Platforms
+        - Document Automation & Generation
+        - Image & Video Automation
+        - Image Processing & Asset Automation
+        - Browser Automation & Web Scraping
+        - AI Agents & LLM Workflows
+        - Marketing & Customer Automation
+        - Data Integration & Pipeline Automation
+        - Developer & DevOps Automation
+        - Business Process Automation & RPA
+        - New category proposal
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Factual description
+      description: In one or two sentences, explain what the tool automates and who it is for.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it belongs
+      description: Explain why the tool is useful and relevant to this collection.
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you affiliated with this tool?
+      options:
+        - No affiliation
+        - Founder or owner
+        - Employee or contractor
+        - Partner, affiliate, or investor
+        - Other relationship
+    validations:
+      required: true
+  - type: textarea
+    id: affiliation-details
+    attributes:
+      label: Affiliation details
+      description: If applicable, briefly describe your relationship to the tool.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I used an official, non-affiliate URL.
+          required: true
+        - label: I checked that the tool is not already listed.
+          required: true
+        - label: The information in this suggestion is accurate to the best of my knowledge.
+          required: true
